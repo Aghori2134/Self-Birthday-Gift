@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday to me | 7 December – My Journey</title>
+  <meta name="description" content="A personal birthday website by Gaurav celebrating 7 December, personal growth, favourite movies, music, dreams, self-motivation, and love for his mom.">
+  <meta name="keywords" content="Gaurav birthday, 7 December birthday, birthday website, personal birthday page, favourite movies, music playlist, motivational notes, web developer journey">
+  <meta name="author" content="Gaurav">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09080e">
+  <link rel="canonical" href="https://your-domain.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Happy Birthday Gaurav | A Celebration of My Journey">
+  <meta property="og:description" content="A personal birthday space filled with music, favourite movies, meaningful notes, dreams, and gratitude.">
+  <meta property="og:url" content="https://your-domain.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:site_name" content="Gaurav's Birthday Journey">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Happy Birthday Gaurav">
+  <meta name="twitter:description" content="Celebrating life, dreams, music, memories, and another chapter.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Gaurav's Birthday Journey",
+    "description": "A personal birthday website celebrating life, music, favourite movies, personal growth, dreams, and family love.",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "name": "Gaurav"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "When is Gaurav's birthday?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gaurav celebrates his birthday on 7 December."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is this birthday website about?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This website is a personal birthday celebration featuring favourite movies, music, self-motivation notes, dreams, personal reflections and a heartfelt letter to his mom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are Gaurav's favourite things?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This birthday website features favourite movies, music, technology, coding, personal growth and meaningful memories."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why did Gaurav create this website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "He created it as a personal birthday gift to himself, a reminder to appreciate his journey, celebrate his progress, keep learning and stay hopeful about the future."
+        }
+      }
+    ]
+  }
+  </script>
+
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #09080e;
+    }
+
+    .heading {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .glass {
+      background: rgba(24, 20, 34, 0.78);
+      border: 1px solid rgba(167, 139, 250, 0.15);
+      backdrop-filter: blur(16px);
+    }
+
+    .purple-line {
+      background: linear-gradient(
+        90deg,
+        transparent,
+        #8b5cf6,
+        transparent
+      );
+    }
+
+    .music-card:hover {
+      border-color: #8b5cf6;
+      background: #20182e;
+    }
+
+    .note-card {
+      transition: transform 0.25s, border-color 0.25s;
+    }
+
+    .note-card:hover {
+      transform: translateY(-4px);
+      border-color: #7655a8;
+    }
+
+    .popover-box {
+      background: #171320;
+      color: white;
+      border: 1px solid #7655a8;
+      border-radius: 22px;
+      padding: 26px;
+      width: min(92vw, 440px);
+      max-height: 85vh;
+      overflow-y: auto;
+      margin: auto;
+      box-shadow: 0 0 60px rgba(139, 92, 246, 0.2);
+    }
+
+    .popover-box::backdrop {
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(5px);
+    }
+
+    .popover-box:popover-open {
+      animation: popup 0.2s ease;
+    }
+
+    @keyframes popup {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid #a78bfa;
+      outline-offset: 4px;
+    }
+
+    ::selection {
+      background: #6d28d9;
+      color: white;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      html {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+</head>
+
+<body class="text-white antialiased">
+
+<header class="fixed top-0 z-50 w-full bg-[#09080e]/90 backdrop-blur-xl border-b border-white/10">
+
+  <nav aria-label="Main navigation"
+    class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+    <a href="#home" class="flex items-center gap-3 text-purple-400 text-xl font-bold">
+      <i class="ri-crown-3-fill text-purple-400 text-2xl"></i>
+      Gaurav
+    </a>
+
+    <div class="hidden lg:flex gap-7 text-sm text-gray-400">
+
+      <a href="#home" class="hover:text-purple-300">Home</a>
+      <a href="#movies" class="hover:text-purple-300">Movies</a>
+      <a href="#music" class="hover:text-purple-300">Music</a>
+      <a href="#notes" class="hover:text-purple-300">My Notes</a>
+      <a href="#mom" class="hover:text-purple-300">Mom</a>
+      <a href="#about" class="hover:text-purple-300">About</a>
+      <a href="#faq" class="hover:text-purple-300">FAQ</a>
+
+    </div>
+
+    <a href="#music"
+      class="text-sm border border-purple-500/30 px-4 py-2 rounded-full text-purple-300 hover:bg-purple-500/10">
+
+      <i class="ri-headphone-line mr-1"></i>
+      My Playlist
+
+    </a>
+
+  </nav>
+
+</header>
+
+<main>
+
+<section id="home" aria-labelledby="hero-title"
+  class="min-h-screen flex items-center relative overflow-hidden pt-24">
+
+  <div class="absolute top-10 left-10 w-72 h-72 bg-purple-700/10 rounded-full blur-[120px]"></div>
+  <div class="absolute bottom-10 right-10 w-72 h-72 bg-violet-500/10 rounded-full blur-[120px]"></div>
+
+  <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-14 items-center relative">
+
+    <div class="order-2 lg:order-1">
+
+      <img
+        src="images/img5.jpeg"
+        alt="A peaceful night sky representing dreams, new beginnings and personal growth"
+        fetchpriority="high"
+        class="w-full h-[450px] md:h-[560px] object-cover rounded-3xl border border-purple-500/20">
+
+      <div class="glass rounded-2xl p-5 -mt-24 mx-5 relative">
+
+        <p class="text-purple-300 text-xs uppercase tracking-[4px]">
+          Another year, another chapter
+        </p>
+
+        <h2 class="heading text-2xl mt-3">
+          Becoming the person I dream of.
+        </h2>
+
+      </div>
+
+    </div>
+
+    <div class="order-1 lg:order-2">
+
+      <p class="uppercase tracking-[5px] text-purple-400 text-xs mb-6">
+        7 December · My Birthday
+      </p>
+
+      <h1 id="hero-title" class="heading text-6xl md:text-8xl leading-tight">
+        Happy Birthday
+        <span class="block text-purple-400 italic">To Me.</span>
+      </h1>
+
+      <div class="h-px w-32 purple-line my-8"></div>
+
+      <p class="text-gray-300 text-lg leading-8">
+        Today I celebrate another year of life, new lessons, old memories,
+        unfinished dreams and the opportunity to become a better version
+        of myself.
+      </p>
+
+      <p class="text-gray-400 leading-8 mt-5">
+        This page is a gift from me to myself — a small space filled
+        with music, movies, personal thoughts, gratitude and reminders
+        of the life I want to build.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-8">
+
+        <a href="#notes"
+          class="bg-purple-600 hover:bg-purple-500 px-7 py-3 rounded-full text-sm transition">
+
+          <i class="ri-heart-3-line mr-2"></i>
+          My Birthday Notes
+
+        </a>
+
+        <a href="#music"
+          class="border border-white/15 hover:border-purple-400 px-7 py-3 rounded-full text-sm transition">
+
+          <i class="ri-music-2-line mr-2"></i>
+          Listen To Music
+
+        </a>
+
+      </div>
+
+      <p class="text-gray-500 text-sm mt-8">
+        <i class="ri-sparkling-fill text-purple-400 mr-2"></i>
+        My life, my journey, my story.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<section id="movies" aria-labelledby="movies-title"
+  class="py-24 bg-[#0e0c14]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <header class="mb-12">
+
+      <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+        My personal favourites
+      </p>
+
+      <h2 id="movies-title" class="heading text-4xl md:text-5xl mt-4">
+        Movies I Love
+      </h2>
+
+      <p class="text-gray-400 mt-4 max-w-2xl leading-7">
+        Stories, characters, imagination and worlds that make watching
+        movies one of my favourite ways to spend time.
+      </p>
+
+    </header>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy-D_FTgVYdjn6DGgAB7FKBVy9KbuzlNelgejBKnja3A&s=10"
+          alt="Interstellar movie poster"
+          loading="lazy"
+          class="w-full h-64 md:h-80 object-cover rounded-2xl">
+
+        <h3 class="font-semibold mt-4">Shiddat</h3>
+        <p class="text-gray-500 text-xs mt-1">Madness · love · Emotion</p>
+      </article>
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROrbMJY1P_BDpjc4MQpSpemG6L2h2VZWzzDUqgjjBmNg&s=10"
+          alt="Your Name animated movie"
+          loading="lazy"
+          class="w-full h-64 md:h-80 object-cover rounded-2xl">
+
+        <h3 class="font-semibold mt-4">sanam teri kasam</h3>
+        <p class="text-gray-500 text-xs mt-1">love · loyalty</p>
+      </article>
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47VHij3ijXZb-fwWvMEUFfx9urnGHZVCgD4VewtQo5g&s=10"
+          alt="Inception movie artwork"
+          loading="lazy"
+          class="w-full h-64 md:h-80 object-cover rounded-2xl">
+
+        <h3 class="font-semibold mt-4">KGF Chapter-2</h3>
+        <p class="text-gray-500 text-xs mt-1">Action · Love</p>
+      </article>
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fMxjRck-hY6tdV_nW-SnIWjFEvO3SGjYc77oCHjPUg&s=10"
+          alt="Demon Slayer anime artwork"
+          loading="lazy"
+          class="w-full h-64 md:h-80 object-cover rounded-2xl">
+
+        <h3 class="font-semibold mt-4">Demon Slayer</h3>
+        <p class="text-gray-500 text-xs mt-1">Anime · Action</p>
+      </article>
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHcjyr_uLSIajh1PEQOHL5AJ4ROJbuopDcxagx8HRoQQ&s=10"
+          alt="Jurassic World movie artwork"
+          loading="lazy"
+          class="w-full h-64 md:h-80 object-cover rounded-2xl">
+
+        <h3 class="font-semibold mt-4">Dragon Ball Z</h3>
+        <p class="text-gray-500 text-xs mt-1">Adventure · Anime</p>
+      </article>
+
+    </div>
+
+    <p class="heading italic text-gray-500 text-center mt-12">
+      Every story leaves a little something behind.
+    </p>
+
+  </div>
+
+</section>
+<section id="music" aria-labelledby="music-title"
+  class="py-24">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <header class="mb-12">
+
+      <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+        Music and memories
+      </p>
+
+      <h2 id="music-title" class="heading text-4xl md:text-5xl mt-4">
+        My Favourite Music
+      </h2>
+
+      <p class="text-gray-400 mt-4">
+        Select a song to open its personal music player.
+      </p>
+
+    </header>
+
+    <div class="grid lg:grid-cols-2 gap-8">
+      <div class="glass rounded-3xl p-6 md:p-8">
+
+        <h3 class="text-xl font-semibold mb-6">
+          <i class="ri-play-list-2-fill text-purple-400 mr-2"></i>
+          My Playlist
+        </h3>
+        <button popovertarget="music1"
+          aria-label="Open Raatan Lambiyan music player"
+          class="music-card w-full flex items-center justify-between gap-4 p-4 rounded-2xl border border-white/5 mb-3 text-left">
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 text-xl">
+              <i class="ri-music-fill"></i>
+            </div>
+
+            <div>
+              <h4 class="font-medium"> Nadaan Parindey</h4>
+              <p class="text-gray-500 text-sm">A.R. Rahman, Mohit Chauhan</p>
+            </div>
+
+          </div>
+
+          <i class="ri-play-circle-fill text-purple-400 text-2xl"></i>
+
+        </button>
+        <button popovertarget="music2"
+          aria-label="Open Tum Hi Ho music player"
+          class="music-card w-full flex items-center justify-between gap-4 p-4 rounded-2xl border border-white/5 mb-3 text-left">
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 text-xl">
+              <i class="ri-music-fill"></i>
+            </div>
+
+            <div>
+              <h4 class="font-medium">Sanam Teri Kasam</h4>
+              <p class="text-gray-500 text-sm">Ankit Tiwari, Palak Muchhal</p>
+            </div>
+
+          </div>
+
+          <i class="ri-play-circle-fill text-purple-400 text-2xl"></i>
+
+        </button>
+        <button popovertarget="music3"
+          aria-label="Open The Nights music player"
+          class="music-card w-full flex items-center justify-between gap-4 p-4 rounded-2xl border border-white/5 mb-3 text-left">
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 text-xl">
+              <i class="ri-music-fill"></i>
+            </div>
+
+            <div>
+              <h4 class="font-medium">fir mohabbat</h4>
+              <p class="text-gray-500 text-sm">Arjit Singh</p>
+            </div>
+
+          </div>
+
+          <i class="ri-play-circle-fill text-purple-400 text-2xl"></i>
+
+        </button>
+
+        <button popovertarget="music4"
+          aria-label="Open Faded music player"
+          class="music-card w-full flex items-center justify-between gap-4 p-4 rounded-2xl border border-white/5 mb-3 text-left">
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 text-xl">
+              <i class="ri-music-fill"></i>
+            </div>
+
+            <div>
+              <h4 class="font-medium">Kakan</h4>
+              <p class="text-gray-500 text-sm">Shankar Mahadevan & Neha Rajpal</p>
+            </div>
+
+          </div>
+
+          <i class="ri-play-circle-fill text-purple-400 text-2xl"></i>
+
+        </button>
+        <button popovertarget="music5"
+          aria-label="Open Die With A Smile music player"
+          class="music-card w-full flex items-center justify-between gap-4 p-4 rounded-2xl border border-white/5 mb-3 text-left">
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 text-xl">
+              <i class="ri-music-fill"></i>
+            </div>
+
+            <div>
+              <h4 class="font-medium">Tere Hawaale</h4>
+              <p class="text-gray-500 text-sm"> Arijit Singh</p>
+            </div>
+
+          </div>
+
+          <i class="ri-play-circle-fill text-purple-400 text-2xl"></i>
+
+        </button>
+
+      </div>
+
+
+      <!-- MUSIC DESCRIPTION -->
+
+      <div class="rounded-3xl border border-purple-500/20 bg-gradient-to-br from-[#1c1529] to-[#0c0a11] p-8 md:p-12 flex flex-col justify-center">
+
+        <i class="ri-headphone-fill text-purple-400 text-5xl"></i>
+
+        <h3 class="heading text-4xl mt-7">
+          Music speaks when words are silent.
+        </h3>
+
+        <p class="text-gray-400 leading-8 mt-5">
+          Some songs bring memories, some make me dream and some help me
+          slow down. Music is a small part of my world where I can simply
+          relax, think and enjoy the moment.
+        </p>
+
+        <div class="purple-line h-px my-8"></div>
+
+        <p class="heading italic text-purple-300 text-xl">
+          Listen. Feel. Breathe. Repeat.
+        </p>
+
+      </div>
+
+  </div>
+
+</section>
+<div id="music1" popover class="popover-box">
+
+  <button popovertarget="music1" popovertargetaction="hide"
+    aria-label="Close music player"
+    class="ml-auto block text-xl text-gray-400">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <i class="ri-music-2-fill text-purple-400 text-4xl"></i>
+
+  <h2 class="heading text-3xl mt-4">Raatan Lambiyan</h2>
+  <p class="text-gray-400 mt-2">Jubin Nautiyal</p>
+
+  <audio controls preload="none" class="w-full mt-6">
+    <source src="audio/audio1.mp3" type="audio/mpeg">
+    Your browser does not support the audio player.
+  </audio>
+
+  <p class="text-sm text-purple-300 mt-5">
+    A melody for peaceful moments and late-night thoughts.
+  </p>
+
+</div>
+
+
+<div id="music2" popover class="popover-box">
+
+  <button popovertarget="music2" popovertargetaction="hide"
+    aria-label="Close music player"
+    class="ml-auto block text-xl text-gray-400">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <i class="ri-music-2-fill text-purple-400 text-4xl"></i>
+
+  <h2 class="heading text-3xl mt-4">Tum Hi Ho</h2>
+  <p class="text-gray-400 mt-2">Arijit Singh</p>
+
+  <audio controls preload="none" class="w-full mt-6">
+    <source src="audio/audio2.mp3" type="audio/mpeg">
+    Your browser does not support the audio player.
+  </audio>
+
+  <p class="text-sm text-purple-300 mt-5">
+    A song for the moments when music says everything.
+  </p>
+
+</div>
+
+
+<div id="music3" popover class="popover-box">
+
+  <button popovertarget="music3" popovertargetaction="hide"
+    aria-label="Close music player"
+    class="ml-auto block text-xl text-gray-400">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <i class="ri-music-2-fill text-purple-400 text-4xl"></i>
+
+  <h2 class="heading text-3xl mt-4">The Nights</h2>
+  <p class="text-gray-400 mt-2">Avicii</p>
+
+  <audio controls preload="none" class="w-full mt-6">
+    <source src="audio/audio3.mp3" type="audio/mpeg">
+    Your browser does not support the audio player.
+  </audio>
+
+  <p class="text-sm text-purple-300 mt-5">
+    A reminder to live, explore and create unforgettable memories.
+  </p>
+
+</div>
+
+
+<div id="music4" popover class="popover-box">
+
+  <button popovertarget="music4" popovertargetaction="hide"
+    aria-label="Close music player"
+    class="ml-auto block text-xl text-gray-400">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <i class="ri-music-2-fill text-purple-400 text-4xl"></i>
+
+  <h2 class="heading text-3xl mt-4">Faded</h2>
+  <p class="text-gray-400 mt-2">Alan Walker</p>
+
+  <audio controls preload="none" class="w-full mt-6">
+    <source src="audio/audio4.mp3" type="audio/mpeg">
+    Your browser does not support the audio player.
+  </audio>
+
+  <p class="text-sm text-purple-300 mt-5">
+    A soundtrack for quiet thoughts and imagination.
+  </p>
+
+</div>
+
+
+<div id="music5" popover class="popover-box">
+
+  <button popovertarget="music5" popovertargetaction="hide"
+    aria-label="Close music player"
+    class="ml-auto block text-xl text-gray-400">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <i class="ri-music-2-fill text-purple-400 text-4xl"></i>
+
+  <h2 class="heading text-3xl mt-4">Die With A Smile</h2>
+  <p class="text-gray-400 mt-2">Bruno Mars</p>
+
+  <audio controls preload="none" class="w-full mt-6">
+    <source src="audio/audio5.mp3" type="audio/mpeg">
+    Your browser does not support the audio player.
+  </audio>
+
+  <p class="text-sm text-purple-300 mt-5">
+    A reminder to value the moments that make life beautiful.
+  </p>
+
+</div>
+<section id="notes" aria-labelledby="notes-title"
+  class="py-24 bg-[#0e0c14]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <header class="mb-12">
+
+      <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+        Personal reflections
+      </p>
+
+      <h2 id="notes-title" class="heading text-4xl md:text-5xl mt-4">
+        Letters To Myself
+      </h2>
+
+      <p class="text-gray-400 mt-4 max-w-2xl leading-7">
+        Small reminders about self-respect, progress, patience,
+        hope and the person I am becoming.
+      </p>
+
+    </header>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Note 1 -->
+
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-heart-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">I Am Enough</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          My worth is not measured by comparison or perfection.
+        </p>
+
+        <button popovertarget="note1"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-rocket-2-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">Keep Going</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          My dreams deserve patience, effort and consistency.
+        </p>
+
+        <button popovertarget="note2"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-sun-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">Better Days</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          My current chapter does not define my entire story.
+        </p>
+
+        <button popovertarget="note3"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-compass-3-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">Trust The Journey</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          I can take my time and learn along the way.
+        </p>
+
+        <button popovertarget="note4"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-award-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">Proud Of Myself</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          Every little step forward deserves recognition.
+        </p>
+
+        <button popovertarget="note5"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+
+      <article class="note-card glass rounded-3xl p-7">
+
+        <i class="ri-moon-fill text-purple-400 text-3xl"></i>
+
+        <h3 class="text-xl font-semibold mt-5">My Peace Matters</h3>
+
+        <p class="text-gray-400 text-sm mt-3 leading-6">
+          Rest, balance and kindness toward myself matter.
+        </p>
+
+        <button popovertarget="note6"
+          class="mt-6 text-purple-300 text-sm">
+
+          Read my note
+          <i class="ri-arrow-right-line"></i>
+
+        </button>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<div id="note1" popover class="popover-box">
+
+  <button popovertarget="note1" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-heart-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Dear Me</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      I don't have to be perfect to be worthy of good things.
+      I am learning, growing and discovering myself every day.
+      My worth is not defined by my mistakes, my achievements
+      or anybody else's opinion.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      I am enough, and I deserve to believe that.
+    </p>
+
+  </div>
+
+</div>
+
+
+<div id="note2" popover class="popover-box">
+
+  <button popovertarget="note2" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-rocket-2-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Keep Going</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      The skills I am learning, the effort I put in and the time I spend
+      improving myself are all part of my future.
+      I don't need to have everything figured out today.
+      I just need to keep learning, practising and taking the next step.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      Small steps can build a meaningful future.
+    </p>
+
+  </div>
+
+</div>
+
+
+<div id="note3" popover class="popover-box">
+
+  <button popovertarget="note3" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-sun-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Better Days</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      Not every day will be easy, and that's okay.
+      I can learn from difficult moments without letting them
+      define me. There are new things to discover, people to meet,
+      experiences to enjoy and opportunities still ahead.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      My story still has so much to offer.
+    </p>
+
+  </div>
+
+</div>
+
+
+<div id="note4" popover class="popover-box">
+
+  <button popovertarget="note4" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-compass-3-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Trust My Journey</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      I don't need to compare my timeline with anyone else's.
+      I can explore, make mistakes, change direction and try again.
+      It is okay if my path looks different.
+      What matters is that I keep building a life that feels meaningful to me.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      One step at a time.
+    </p>
+
+  </div>
+
+</div>
+
+
+<div id="note5" popover class="popover-box">
+
+  <button popovertarget="note5" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-award-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Proud Of Myself</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      I am proud of the effort I have made, the lessons I have learned
+      and the courage it takes to try something new.
+      I may still have many goals to reach, but I can appreciate
+      my progress without waiting for everything to be perfect.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      Progress is worth celebrating.
+    </p>
+
+  </div>
+
+</div>
+
+
+<div id="note6" popover class="popover-box">
+
+  <button popovertarget="note6" popovertargetaction="hide"
+    aria-label="Close note"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-moon-fill text-purple-400 text-4xl"></i>
+
+    <h2 class="heading text-3xl mt-5">My Peace Matters</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      I can rest without feeling guilty.
+      I can say no when I need to.
+      I can take a breath, slow down and give myself time.
+      Taking care of myself is also part of building the future I want.
+    </p>
+
+    <p class="heading italic text-purple-300 text-xl mt-6">
+      I deserve kindness from myself too.
+    </p>
+
+  </div>
+
+</div>
+<section id="mom" aria-labelledby="mom-title"
+  class="py-24">
+
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+    <div>
+
+      <img
+        src="images/img11.jpeg"
+        alt="A warm symbolic photograph representing love, care and family"
+        loading="lazy"
+        class="w-full h-[450px] object-cover rounded-3xl border border-purple-500/20">
+
+    </div>
+
+    <div>
+
+      <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+        The most precious love in my life
+      </p>
+
+      <h2 id="mom-title" class="heading text-5xl mt-5">
+        A Letter To
+        <span class="text-purple-400 italic">Mom.</span>
+      </h2>
+
+      <p class="text-gray-400 leading-8 mt-7">
+        No birthday feels complete without remembering the person
+        whose love, care and support mean so much to me.
+        My mom is one of the most important parts of my life.
+      </p>
+
+      <p class="text-gray-400 leading-8 mt-5">
+        As I grow older, one of my biggest dreams is to build a future
+        that brings happiness to her and makes her proud.
+      </p>
+
+      <button popovertarget="momnote"
+        class="mt-8 px-7 py-3 bg-purple-600 hover:bg-purple-500 rounded-full transition">
+
+        <i class="ri-heart-fill mr-2"></i>
+        Open My Letter To Mom
+
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+<div id="momnote" popover class="popover-box">
+
+  <button popovertarget="momnote" popovertargetaction="hide"
+    aria-label="Close letter"
+    class="ml-auto block text-gray-400 text-xl">
+    <i class="ri-close-line"></i>
+  </button>
+
+  <div class="text-center">
+
+    <i class="ri-heart-fill text-purple-400 text-5xl"></i>
+
+    <h2 class="heading text-3xl mt-5">Dear Mom,</h2>
+
+    <div class="purple-line h-px my-6"></div>
+
+    <p class="text-gray-300 leading-8">
+      I don't think words will ever be enough to explain how much I love you.
+      Your care, your support, your patience and all the little things
+      you do mean more to me than I can ever express.
+    </p>
+
+    <p class="text-gray-300 leading-8 mt-5">
+      As I celebrate another birthday, I want to remind myself that one
+      of the most meaningful things I can do in life is to keep growing,
+      become a better person and make you proud.
+    </p>
+
+    <p class="text-gray-300 leading-8 mt-5">
+      I dream of giving you happiness, beautiful experiences and the comfort
+      you deserve. Thank you for being a part of my life, for caring
+      about me and for loving me in your own beautiful way.
+    </p>
+
+    <h3 class="heading italic text-purple-300 text-2xl mt-7">
+      I love you, Mom. Always.
+    </h3>
+
+    <p class="text-gray-500 text-sm mt-5">
+      With love, Gaurav.
+    </p>
+
+  </div>
+
+</div>
+
+<section id="gallery" class="py-24 px-6 bg-[#050507] text-white">
+
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end
+                    justify-between gap-6 mb-12">
+
+            <div>
+                <p class="text-purple-400 uppercase tracking-[5px]
+                          text-xs mb-4">
+                    My Memories • My Moments
+                </p>
+
+                <h2 class="text-4xl md:text-6xl font-bold
+                           tracking-tight">
+                    Moments I Want <br>
+                    <span class="text-purple-500">To Remember.</span>
+                </h2>
+
+                <p class="text-gray-400 mt-5 max-w-lg leading-7">
+                    Every picture holds a moment, every moment holds
+                    a story, and every story is a little part of me.
+                </p>
+            </div>
+
+            <div class="text-gray-500 text-sm tracking-widest
+                        uppercase md:text-right">
+                <p>My Personal Gallery</p>
+                <p class="text-purple-400 mt-2">December 07</p>
+            </div>
+
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2
+                    lg:grid-cols-4 gap-5">
+
+            <div class="group relative md:col-span-2 md:row-span-2
+                        overflow-hidden rounded-3xl bg-[#15131b]
+                        min-h-[350px]">
+
+                <img
+                    src="images/img4.jpeg"
+                    alt="Beautiful night sky and peaceful atmosphere"
+                    class="w-full h-full min-h-[350px] md:min-h-[550px]
+                           object-cover transition duration-700
+                           group-hover:scale-110">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black via-black/20 to-transparent"></div>
+
+                <div class="absolute bottom-0 left-0 p-7">
+                    <span class="text-purple-300 text-xs
+                                 tracking-[3px] uppercase">
+                        01 / Favorite Moment
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-3">
+                        Lost In My Own World
+                    </h3>
+
+                    <p class="text-gray-300 mt-2 text-sm">
+                        A moment of peace away from everything.
+                    </p>
+                </div>
+
+                <button popovertarget="photo1"
+                    class="absolute top-5 right-5 bg-white/10
+                           backdrop-blur-lg border border-white/20
+                           rounded-full w-11 h-11 flex items-center
+                           justify-center hover:bg-purple-600 transition">
+                    <i class="ri-expand-diagonal-line text-xl"></i>
+                </button>
+
+                <div id="photo1" popover
+                    class="m-auto border border-purple-500/30
+                           rounded-2xl bg-[#09070d] p-3
+                           max-w-4xl w-[90%]">
+
+                    <img
+                        src="images/img4.jpeg"
+                        alt="Night sky photograph"
+                        class="w-full max-h-[80vh] object-contain rounded-xl">
+
+                    <button popovertarget="photo1"
+                        popovertargetaction="hide"
+                        class="mt-3 text-gray-300 text-sm
+                               hover:text-purple-400">
+                        <i class="ri-close-line"></i> Close
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl
+                        min-h-[260px] bg-[#15131b]">
+
+                <img
+                    src="images/img2.jpeg"
+                    alt="Ocean waves and blue water"
+                    class="w-full h-full min-h-[260px] object-cover
+                           transition duration-700 group-hover:scale-110">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-5 left-5">
+                    <p class="text-purple-300 text-xs tracking-widest">
+                        02 / PEACE
+                    </p>
+                    <h3 class="text-xl font-semibold mt-2">
+                        Finding Peace
+                    </h3>
+                </div>
+
+            </div>
+
+
+            <div class="group relative overflow-hidden rounded-3xl
+                        min-h-[260px] bg-[#15131b]">
+
+                <img
+                    src="images/img1.jpeg"
+                    alt="Portrait photography and personal memories"
+                    class="w-full h-full min-h-[260px] object-cover
+                           transition duration-700 group-hover:scale-110">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-5 left-5">
+                    <p class="text-purple-300 text-xs tracking-widest">
+                        03 / MEMORIES
+                    </p>
+                    <h3 class="text-xl font-semibold mt-2">
+                        A Part Of Me
+                    </h3>
+                </div>
+
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl
+                        min-h-[260px] bg-[#15131b]">
+
+                <img
+                    src="images/img6.jpeg"
+                    alt="Mountains surrounded by clouds"
+                    class="w-full h-full min-h-[260px] object-cover
+                           transition duration-700 group-hover:scale-110">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-5 left-5">
+                    <p class="text-purple-300 text-xs tracking-widest">
+                        04 / DREAMS
+                    </p>
+                    <h3 class="text-xl font-semibold mt-2">
+                        Beyond My Limits
+                    </h3>
+                </div>
+
+            </div>
+
+
+            <div class="group relative overflow-hidden rounded-3xl
+                        min-h-[260px] bg-[#15131b]">
+
+                <img
+                    src="images/img10.jpeg"
+                    alt="Sunrise illuminating a peaceful landscape"
+                    class="w-full h-full min-h-[260px] object-cover
+                           transition duration-700 group-hover:scale-110">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-5 left-5">
+                    <p class="text-purple-300 text-xs tracking-widest">
+                        05 / NEW BEGINNING
+                    </p>
+                    <h3 class="text-xl font-semibold mt-2">
+                        Another Chapter
+                    </h3>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="mt-12 border-t border-white/10 pt-8
+                    flex flex-col md:flex-row justify-between gap-4">
+
+            <p class="text-gray-400 text-sm">
+                Capturing memories. Creating stories. Becoming myself.
+            </p>
+
+            <p class="text-purple-400 text-sm tracking-widest">
+                <i class="ri-heart-3-line"></i>
+                MADE WITH LOVE
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="about" aria-labelledby="about-title"
+  class="py-24 bg-[#0e0c14]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <article class="glass rounded-3xl p-8 md:p-12 grid md:grid-cols-[180px_1fr] gap-10 items-center">
+
+      <div class="w-40 h-40 rounded-full border border-purple-500/40 flex items-center justify-center bg-purple-500/5 mx-auto">
+
+        <img src="images/img1.jpeg" class="w-full h-full rounded-full">
+
+      </div>
+
+      <div>
+
+        <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+          Personal introduction
+        </p>
+
+        <h2 id="about-title" class="heading text-4xl mt-4">
+          About Me
+        </h2>
+
+        <p class="text-gray-400 leading-8 mt-5">
+          Hi, I'm Gaurav — someone who enjoys technology, movies,
+          music, creativity and learning new things.
+          I am exploring web development and working toward improving
+          my coding skills through practice and personal projects.
+        </p>
+
+        <p class="text-gray-400 leading-8 mt-4">
+          I have dreams for my future, new skills I want to learn
+          and ideas I want to turn into real projects.
+          This birthday page is a reminder to enjoy the journey
+          while I keep growing.
+        </p>
+
+        <div class="flex flex-wrap gap-3 mt-7">
+
+          <span class="px-4 py-2 rounded-full bg-purple-500/10 text-purple-300 text-xs">
+            <i class="ri-code-s-slash-line mr-1"></i>
+            Web Development
+          </span>
+
+          <span class="px-4 py-2 rounded-full bg-purple-500/10 text-purple-300 text-xs">
+            <i class="ri-movie-2-line mr-1"></i>
+            Movies
+          </span>
+
+          <span class="px-4 py-2 rounded-full bg-purple-500/10 text-purple-300 text-xs">
+            <i class="ri-headphone-line mr-1"></i>
+            Music
+          </span>
+
+          <span class="px-4 py-2 rounded-full bg-purple-500/10 text-purple-300 text-xs">
+            <i class="ri-lightbulb-flash-line mr-1"></i>
+            Learning
+          </span>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+<section id="faq" aria-labelledby="faq-title"
+  class="py-24">
+
+  <div class="max-w-4xl mx-auto px-6">
+
+    <header class="text-center mb-12">
+
+      <p class="text-purple-400 uppercase tracking-[4px] text-xs">
+        Frequently asked questions
+      </p>
+
+      <h2 id="faq-title" class="heading text-4xl md:text-5xl mt-4">
+        About This Birthday Page
+      </h2>
+
+      <p class="text-gray-400 mt-5 leading-7">
+        A few simple details about this personal birthday website.
+      </p>
+
+    </header>
+
+    <div class="space-y-4">
+
+      <article class="glass rounded-2xl p-6">
+
+        <h3 class="font-semibold text-lg">
+          When is my birthday?
+        </h3>
+
+        <p class="text-gray-400 mt-3 leading-7">
+          My birthday is on 7 December. This website is my personal
+          way of celebrating another year of life and new beginnings.
+        </p>
+
+      </article>
+
+      <article class="glass rounded-2xl p-6">
+
+        <h3 class="font-semibold text-lg">
+          What is this website?
+        </h3>
+
+        <p class="text-gray-400 mt-3 leading-7">
+          This is a personal birthday webpage with my favourite movies,
+          music, motivational notes, personal thoughts and a letter
+          expressing my love for my mom.
+        </p>
+
+      </article>
+
+      <article class="glass rounded-2xl p-6">
+
+        <h3 class="font-semibold text-lg">
+          Why did I make this website?
+        </h3>
+
+        <p class="text-gray-400 mt-3 leading-7">
+          I wanted to give myself something personal and meaningful
+          on my birthday — a digital reminder to appreciate my life,
+          enjoy my interests, keep learning and look forward to my future.
+        </p>
+
+      </article>
+
+      <article class="glass rounded-2xl p-6">
+
+        <h3 class="font-semibold text-lg">
+          What can I find on this page?
+        </h3>
+
+        <p class="text-gray-400 mt-3 leading-7">
+          The page includes birthday reflections, favourite movies,
+          a personal music list with audio players, encouraging
+          messages, a letter to mom, an introduction and social links.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+<footer class="border-t border-white/10 bg-[#09080e] pt-16 pb-8">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+
+        <a href="#home" class="text-2xl font-bold">
+          Gaurav<span class="text-purple-400">.</span>
+        </a>
+      </div>
+
+      <div>
+
+        <h2 class="text-sm font-semibold mb-5">
+          Connect With Me
+        </h2>
+
+        <div class="flex flex-wrap gap-4">
+
+          <a href="https://www.instagram.com/confused_gaurav_/?hl=en"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit my Instagram profile"
+             class="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center text-xl text-gray-400 hover:text-purple-400 hover:border-purple-500 transition">
+
+            <i class="ri-instagram-line"></i>
+
+          </a>
+
+          <a href="https://github.com/Aghori2134"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit my GitHub profile"
+             class="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center text-xl text-gray-400 hover:text-purple-400 hover:border-purple-500 transition">
+
+            <i class="ri-github-fill"></i>
+
+          </a>
+
+          <a href="https://snapchat.com/add/king_gaurav2"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit my Snapchat profile"
+             class="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center text-xl text-gray-400 hover:text-purple-400 hover:border-purple-500 transition">
+
+            <i class="ri-snapchat-line"></i>
+
+          </a>
+          <a href="https://www.linkedin.com/in/gaurav-kondke-2a4341260/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit my LinkedIn profile"
+             class="w-12 h-12 rounded-xl border border-white/10 flex items-center justify-center text-xl text-gray-400 hover:text-purple-400 hover:border-purple-500 transition">
+
+            <i class="ri-linkedin-line"></i>
+
+          </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="purple-line h-px my-10"></div>
+
+  <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-gray-500 text-xs">
+
+    <p>© 7 December · 2005</p>
+
+    <p class="text-purple-300">
+      <i class="ri-heart-fill mr-1"></i>
+      Made with love for myself.
+    </p>
+
+  </div>
+
+</footer>
+
+</main>
+
+</body>
+</html>
